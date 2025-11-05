@@ -1,0 +1,17 @@
+.conteiner{
+    width: 400px;
+    margin: auto;
+    text-align: center;
+    border: 1px solid rgb(165, 42, 155);
+    padding: 300px;
+    box-shadow: 2px 2px 5px rgb(214, 172, 205);
+    border-radius: 5px;
+    background-color: #f08edb;
+}
+
+h1{
+    text-align: center;
+    color: rgb(105, 36, 100);
+    font-family:  comic sans ms;
+    font-size: 50px;
+}
